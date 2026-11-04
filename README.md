@@ -13,7 +13,7 @@ We used the `face_recognition` library to detect face encodings. When a student 
 
 ## Built By (Team Members):
 - **Junna Abhishek**
-- Durga
+- Bashetty Durga
 - Prasad
 - Devisri
 - Honey
